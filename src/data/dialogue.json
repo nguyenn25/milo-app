@@ -1,0 +1,49 @@
+[
+  {
+    "id": "late_night_1",
+    "text": "It's past midnight. You don't have to solve tomorrow tonight—I'll just sit here with you while you rest your eyes.",
+    "forms": ["base", "muse", "eudaimonia"],
+    "timesOfDay": ["lateNight"],
+    "moods": ["exhausted", "anxious", "lonely"],
+    "proOnly": false
+  },
+  {
+    "id": "lonely_base_1",
+    "text": "Even quiet rooms feel lighter when someone notices you're there. Tell me how your energy feels right now.",
+    "forms": ["base"],
+    "moods": ["lonely"],
+    "proOnly": false
+  },
+  {
+    "id": "anxious_base_1",
+    "text": "Aristotle wrote that virtue lives in the calm middle between extremes. Take one slow breath—we only need to handle this single minute.",
+    "forms": ["base", "sage"],
+    "moods": ["anxious"],
+    "proOnly": false
+  },
+  {
+    "id": "curious_logos_1",
+    "text": "A mind fed with small questions never truly stagnates. What is one thing you wondered about today?",
+    "forms": ["base", "sage"],
+    "moods": ["curious", "calm"],
+    "proOnly": false
+  },
+  {
+    "id": "sage_pro_1",
+    "text": "Your Logos discipline has shaped my new form. Knowledge isn't noise—it's clarity under pressure.",
+    "forms": ["sage"],
+    "proOnly": true
+  },
+  {
+    "id": "muse_pro_1",
+    "text": "Every check-in tuned our resonance. Whatever you're carrying today, you don't have to carry it silently.",
+    "forms": ["muse"],
+    "proOnly": true
+  },
+  {
+    "id": "eudaimonia_pro_1",
+    "text": "Body, mind, and heart in equilibrium—Eudaimonia isn't a permanent trophy, just a rhythm we practice together.",
+    "forms": ["eudaimonia"],
+    "proOnly": true
+  }
+]
